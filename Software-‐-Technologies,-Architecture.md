@@ -1,7 +1,7 @@
 ## Tech Stack
 
-Javascript
-HTML
-CSS
-
+* Javascript
+* HTML
+* CSS
+ 
 ## Architecture
