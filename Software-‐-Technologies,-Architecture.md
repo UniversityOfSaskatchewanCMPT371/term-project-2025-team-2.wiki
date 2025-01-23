@@ -1,6 +1,8 @@
 ## Tech Stack
 
 ### Static Web App
+PWA app
+
 * Javascript
 * HTML
 * CSS
