@@ -38,10 +38,10 @@
 ## 2. Formatting
 
 ### 2.1 Indentation
-- Use **2 spaces** for indentation (no tabs).
+- Use **4 spaces** for indentation (no tabs).
   ```javascript
   function greet() {
-    console.log('Hello, world!');
+      console.log('Hello, world!');
   }
   ```
 
