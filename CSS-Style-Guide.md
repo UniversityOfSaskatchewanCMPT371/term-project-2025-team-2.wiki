@@ -35,7 +35,7 @@
 ## 2. Formatting
 
 ### 2.1 Indentation
-- Use **2 spaces** for indentation (do not use tabs).
+- Use **4 spaces** for indentation (do not use tabs).
   ```css
   .container {
     width: 100%;
