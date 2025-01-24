@@ -1,8 +1,7 @@
 ## Tech Stack
 
 ### Static Web App
-PWA app
-
+* PWA app (Firefox doesn't support PWA)
 * Javascript
 * HTML
 * CSS
