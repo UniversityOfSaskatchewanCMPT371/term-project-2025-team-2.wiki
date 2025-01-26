@@ -5,9 +5,10 @@
 * Javascript
 * HTML
 * CSS
+* custom logging solution
 
 ### Docker
-May provide pre-bundle with Nginx in a docker image for one step deploy
+Pre-bundle with Nginx in a docker image for one step deploy
 
 ### Electron
 Potential for creating a electron version - not currently in scope
@@ -37,6 +38,9 @@ classDiagram
 
     class Editor
     Editor : Editor
+
+    class Logger
+    Logger : Writer
  
     UserInterface ..> Uploader
     Uploader ..> Editor
