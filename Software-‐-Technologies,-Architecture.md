@@ -22,16 +22,16 @@ title: DICOM Tag Editor
 ---
 classDiagram
  
-    class UserInterface
-    UserInterface : File Uploader
-    UserInterface : Tag Editor
-    UserInterface : Downloader
+    class WebInterface
+    WebInterface : File Uploader
+    WebInterface : Tag Editor
+    WebInterface : Downloader
 
     class Uploader
-    Uploader : +File name
+    Uploader : File
 
-    class DownLoader
-    DownLoader : +File name
+    class Downloader
+    Downloader : File
     
     class dicomParser.js
     dicomParser.js : External Dependency 
@@ -40,13 +40,13 @@ classDiagram
     Editor : Editor
 
     class Logger
-    Logger : Writer
+    Logger : log
  
-    UserInterface ..> Uploader
-    Uploader ..> Editor
+    WebInterface .. Uploader
+    Uploader .. Editor
     dicomParser.js .. Editor
-    DownLoader ..> Editor
-    UserInterface ..> DownLoader
+    Downloader .. Editor
+    WebInterface .. Downloader
 
 
 ```
