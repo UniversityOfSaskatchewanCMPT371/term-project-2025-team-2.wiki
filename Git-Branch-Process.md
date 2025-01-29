@@ -1,3 +1,4 @@
+# Branching
 ## New Features
 1. Work from development branch
 2. Create a new branch for the new feature
@@ -40,6 +41,47 @@
        commit id: "M4"
        
 
+```
+
+# Pull Request Templates
+Copy and paste below markdown into pull request, then fill out required information.  
+
+## Fix 
+```
+## Describe your changes
+
+## Issue ticket number and link
+
+## Checklist before requesting a review
+- [ ] I have performed a self-review of my code
+- [ ] Tests available? 
+- [ ] Any unintended results? (if so, documented? Other fixes in progress? Tickets created?)
+```
+
+## Feature 
+```
+## Describe the feature
+
+## Kanban ticket number and link
+
+## Checklist before requesting a review
+- [ ] I have performed a self-review of my code
+- [ ] Tests available? 
+- [ ] Verify meets function requirements?
+```
+
+## Other 
+```
+## Describe changes
+
+## Issue ticket number and link
+
+## Feature/Documentation
+
+## Checklist before requesting a review
+- [ ] I have performed a self-review of my code
+- [ ] Tests available? Required?
+- [ ] Infrastructure updates required? 
 ```
 
  
