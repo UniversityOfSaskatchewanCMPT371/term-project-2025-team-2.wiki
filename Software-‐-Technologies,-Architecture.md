@@ -40,13 +40,24 @@ classDiagram
     Editor : Editor
 
     class Logger
-    Logger : log
+    Logger : LogMessage
+
+    class TagDictionary
+    TagDictionary: TagNames
+
+    TagDictionary .. Editor
  
     WebInterface .. Uploader
+    WebInterface .. Editor
     Uploader .. Editor
     dicomParser.js .. Editor
     Downloader .. Editor
     WebInterface .. Downloader
+
+    WebInterface .. Logger
+    Uploader .. Logger
+    Downloader .. Logger
+    Editor .. Logger
 
 
 ```
