@@ -18,7 +18,7 @@ Potential for creating a electron version - not currently in scope
 ```mermaid
 
 ---
-title: DICOM Tag Editor
+title: Modules/Classes
 ---
 classDiagram
  
@@ -59,5 +59,23 @@ classDiagram
     Downloader .. Logger
     Editor .. Logger
 
+```
+
+```mermaid
+---
+title: Layers
+---
+
+flowchart TD
+
+  UI --> Connector --> Loader
+  Loader --> Editor
+
+  Connector --> Logger
+
+  Connector --> Saver
+  Editor --> Saver
+
+  UI --> PWA
 
 ```
