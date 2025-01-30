@@ -27,6 +27,9 @@ classDiagram
     WebInterface : Tag Editor
     WebInterface : Downloader
 
+    class Connector
+    Connector: Connect
+
     class Uploader
     Uploader : File
 
@@ -47,17 +50,19 @@ classDiagram
 
     TagDictionary .. Editor
  
-    WebInterface .. Uploader
-    WebInterface .. Editor
+    Connector .. Uploader
+    Connector .. Editor
     Uploader .. Editor
     dicomParser.js .. Editor
     Downloader .. Editor
-    WebInterface .. Downloader
+    Connector .. Downloader
 
-    WebInterface .. Logger
+    Connector .. Logger
     Uploader .. Logger
     Downloader .. Logger
     Editor .. Logger
+
+    WebInterface .. Connector
 
 ```
 
