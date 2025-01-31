@@ -48,33 +48,59 @@ Copy and paste below markdown into pull request, then fill out required informat
 
 ## Fix 
 ```
-## Describe your changes
+## Issue
+Describe issue
 
-## Issue ticket number and link
+## Fix
+What was done to fix the issue, any outstanding work
 
 ## Checklist before requesting a review
 - [ ] I have performed a self-review of my code
 - [ ] Tests available? 
 - [ ] Any unintended results? (if so, documented? Other fixes in progress? Tickets created?)
+
+Issue ticket number and link
+Use keyword (fixes, closes, etc) #(ticket number)
 ```
 
-## Feature 
+## New Feature / Functionality 
 ```
-## Describe the feature
+## Feature
+Describe the feature added
 
-## Kanban ticket number and link
+## Testing
+Describe testing completed, tests written or why not
 
 ## Checklist before requesting a review
 - [ ] I have performed a self-review of my code
 - [ ] Tests available? 
 - [ ] Verify meets function requirements?
+
+Kanban ticket number and link
+Use keyword (fixes, closes, etc) #(ticket number)
+```
+
+## Testing / Refactor
+```
+## Improvement
+Describe improvement made, tests added, code refactored
+
+## Testing
+Describe what testing was done, or is being added 
+
+## Checklist before requesting a review
+- [ ] I have performed a self-review of my code
+- [ ] Tests available? Required?
+- [ ] Infrastructure updates required? 
+- [ ] Is this after code freeze? (No new functionality added)
+
+Issue ticket number and link
+Use keyword (fixes, closes, etc) #(ticket number)
 ```
 
 ## Other 
 ```
 ## Describe changes
-
-## Issue ticket number and link
 
 ## Feature/Documentation
 
@@ -82,6 +108,14 @@ Copy and paste below markdown into pull request, then fill out required informat
 - [ ] I have performed a self-review of my code
 - [ ] Tests available? Required?
 - [ ] Infrastructure updates required? 
+
+Issue ticket number and link
+Use keyword (fixes, closes, etc) #(ticket number)
+```
+# Pull Request Review Template
+
 ```
 
+
+```
  
