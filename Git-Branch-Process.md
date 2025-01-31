@@ -1,5 +1,22 @@
 # Branching
-## New Features
+
+## Branch Naming
+- Use consistent and descriptive branch names.
+  ```bash
+  feature/user-authentication
+  bugfix/fix-null-pointer
+  ```
+
+## Commit Messages
+- Use clear, concise commit messages.
+- Follow the format: `type: description`.
+  - Types can include `feat`, `fix`, `docs`, `chore`, etc.
+  ```bash
+  feat: add new feature for user authentication
+  fix: resolve issue with null pointer exception
+  ```
+
+## New Feature Branch
 1. Work from development branch
 2. Create a new branch for the new feature
 3. Use a descriptive branch name
@@ -11,11 +28,13 @@
 2. Total test suit and code checks must be run and passed
 3. Sign off for the pull request must include the test team leader
 
-## Hot Fix
+## Hot Fix Branch
 1. Branch off of main
 2. Pull request must be signed off by a supervising team member
 3. Merge into main after test and code checks are passed
 4. Merge hot fix into development branch and other feature branches
+
+***
 
 ```mermaid
   gitGraph
@@ -39,9 +58,13 @@
        merge develop
        commit id: "M3"
        commit id: "M4"
+       checkout develop
+       commit id: "D"
        
 
 ```
+
+***
 
 # Pull Request Templates
 Copy and paste below markdown into pull request, then fill out required information.  
