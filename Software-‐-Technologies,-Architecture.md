@@ -9,9 +9,6 @@
 
 ### Docker
 Pre-bundle with Nginx in a docker image for one step deploy
-
-### Electron
-Potential for creating a electron version - not currently in scope
  
 ## Architecture
 
@@ -65,6 +62,8 @@ classDiagram
     WebInterface .. Connector
 
 ```
+
+***
 
 ```mermaid
 ---
