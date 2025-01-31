@@ -9,14 +9,14 @@ logMessage(level, message) - write message to remote store
 
 ## Log Viewing
 
-local file
+### Local Log File
 ```
-use buttons on footer to set location and filename of local log file
-use save log button to close the file and write out all the messages
+Use buttons on footer to set location and filename of local log file
+Use save log button to close the file and write out all the messages
 **be aware the file is overwritten, not added to**
 ```
 
-Remote Web View of all log messages 
+### Remote Web View of all log messages 
 [Web interface](https://data-a9e6d.web.app/)\
 Log In required\
 Displays Log Messages\
