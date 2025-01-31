@@ -17,7 +17,10 @@ use save log button to close the file and write out all the messages
 ```
 
 Remote Web View of all log messages 
-[Web interface](https://data-a9e6d.web.app/)
+[Web interface](https://data-a9e6d.web.app/)\
+Log In required\
+Displays Log Messages\
+Option to download json file of all messages
 
 ## Parsing Tool Usage
 - find some log parser tools
