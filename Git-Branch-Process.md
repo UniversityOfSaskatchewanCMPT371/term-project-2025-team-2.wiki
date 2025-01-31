@@ -112,10 +112,24 @@ Use keyword (fixes, closes, etc) #(ticket number)
 Issue ticket number and link
 Use keyword (fixes, closes, etc) #(ticket number)
 ```
+
 # Pull Request Review Template
 
 ```
+## Checklist before approval
+- [ ] Reviewed code for style
+- [ ] Basic check of correctness (does it appear like it will do function as intended)
+- [ ] Tests available? Required? Run? Passed?
+- [ ] Infrastructure updates required? (ticket created for updates if needed)
 
+## Corrections
+Any changes required?
+Issues in code?
+Pull request missing information?
+Further testing needed?
+
+## Comments
+Any additional comments about request
 
 ```
  
