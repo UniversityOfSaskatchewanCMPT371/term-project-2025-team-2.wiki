@@ -208,15 +208,13 @@
 
 ### 8.1 Unit Testing
 - Write unit tests for all critical functionality.
-- Use a consistent testing framework (e.g., Mocha, Jasmine, Jest).
+- Use QUnit testing framework.
 
 ### 8.2 Test Naming
 - Name tests clearly to describe the behavior they are testing.
   ```javascript
-  describe('sum function', () => {
-    it('should return the correct sum of two numbers', () => {
-      assert.equal(sum(1, 2), 3);
-    });
+  QUnit.test('a test', function (assert) {
+     assert.equal(1, '1', "String '1' and number 1 have the same value");
   });
   ```
 
