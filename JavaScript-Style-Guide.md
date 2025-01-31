@@ -46,7 +46,8 @@
   ```
 
 ### 2.2 Line Length
-- Limit each line to **80 characters** (maximum 100 characters).
+- Try to limit each line to **80 characters** (maximum 100 characters).
+- Use best judgement for long lines, maximizing code readability.
   
 ### 2.3 Semicolons
 - Always use semicolons to terminate statements.
