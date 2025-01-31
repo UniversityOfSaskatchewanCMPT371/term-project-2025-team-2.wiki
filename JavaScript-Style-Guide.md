@@ -218,25 +218,7 @@
   });
   ```
 
-## 9. Version Control
-
-### 9.1 Commit Messages
-- Use clear, concise commit messages.
-- Follow the format: `type: description`.
-  - Types can include `feat`, `fix`, `docs`, `chore`, etc.
-  ```bash
-  feat: add new feature for user authentication
-  fix: resolve issue with null pointer exception
-  ```
-
-### 9.2 Branch Naming
-- Use consistent and descriptive branch names.
-  ```bash
-  feature/user-authentication
-  bugfix/fix-null-pointer
-  ```
-
-## 10. Conclusion
+## 9. Conclusion
 Follow these guidelines to ensure your JavaScript code is consistent, readable, and maintainable. Proper coding conventions help developers collaborate more effectively and make code easier to manage in the long term.
 
 
