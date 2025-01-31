@@ -9,7 +9,7 @@
   ```
 
 ### 1.2 Use Lowercase for All HTML Tags and Attributes
-- HTML tags and attributes should always be written in lowercase.
+- HTML tags and attributes should always be written in lowercase snake case.
   ```html
   <div id="header">Welcome</div>
   ```
@@ -33,7 +33,7 @@
 ## 2. Structure and Formatting
 
 ### 2.1 Indentation
-- Use **2 spaces** for indentation (no tabs).
+- Use **4 spaces** for indentation (no tabs).
   ```html
   <div>
     <p>Paragraph content here.</p>
