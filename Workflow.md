@@ -28,6 +28,7 @@ This job is responsible for building the app and linting the given code.
 * **Steps:**
     * **Checkout code:** Ensures code is available for the build process.
     * **Set up Node.js:** Configures the correct version of Node.js (18 and 20).
+    * **Install dependencies:** runs `npm install` to install packages.
     * **Lint with Eslint:** Executes `npm run lint`, this runs Eslint to check for issues in the code.
     * **Validate Directory:** List the contents of test directory to make sure that the directory is populated for testing.
     * **Install PlayWright Browsers:** Installs Playwright browsers to be used for testing.
@@ -51,6 +52,15 @@ This action workflow is responsible for building the project and using peaceiris
 This workflow runs on the following triggers
 * **Pushing to the main branch:** Whenever changes are pushed to the main branch, the workflow will run.
 
+### deploy Job 1: **build**
+This job is responsible for building the app and populating the dist directory.
+* **Runs on:** ubuntu-latest
+* **Steps:**
+    * **Checkout code:** Ensures code is available for the build process.
+    * **Set up Node.js:** Configures the correct version of Node.js (18 and 20).
+    * **Install dependencies:** runs `npm install` to install packages.
+    * **Build:** Executes npm run build to compile the app and prepare it for deployment.
+    * **List files in dist:** List the contents of dist directory to make sure that the directory is populated for deployment (might remove).
 
 ### Deploy Job 2: **deploy**
 This job deploys the build onto Github pages
@@ -60,6 +70,20 @@ This job deploys the build onto Github pages
     * **Download dist artifact:** Downloads the dist artifact to be used in Github pages
     * **List the files in directory (for verification) & List contents of dist (for verification):** Verification steps to ensure the proper files are downloaded.
     * **Deploy to github pages:** Uses peaceiris/actions-gh-pages@v3 to deploy the contents of the dist directory to Github pages.
+
+# Playwright Documentation
+## Playwright Overview
+This action workflow is responsible for testing using playwright's built-in runner.
+
+### Playwright Job 1: **test**
+This job is responsible for testing the project using playwright.
+* **Runs on:** ubuntu-latest
+* **Steps:**
+    * **Checkout code:** Ensures code is available for the build process.
+    * **Install dependencies:** runs `npm ci` to install packages.
+    * **Install PlayWright Browsers:** Installs Playwright browsers to be used for testing.
+    * **Run playwright tests:** runs playwright tests with `npx playwright test`.
+
 
 ## Improvements for later
 * **Run Prettier only on changed files:** Configuring prettier to run only on changed files.
