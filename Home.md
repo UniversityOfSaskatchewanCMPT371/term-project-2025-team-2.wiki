@@ -1,4 +1,4 @@
-# DICOM Tag Editor Project
+![logo](https://drive.google.com/uc?export=view&id=1jIk5wzWlDpzqyio9LwB-J7vy9-hjx8zN)
 
 ## Resources
 
