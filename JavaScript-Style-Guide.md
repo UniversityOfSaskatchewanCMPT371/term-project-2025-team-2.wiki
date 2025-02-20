@@ -1,4 +1,4 @@
-# JavaScript Style Guide - Deprecated Use Typescript
+# JavaScript Style Guide - $${\color{red}\textbf{Deprecated Use Typescript}}$$
 
 ## 1. Naming Conventions
 
@@ -218,8 +218,6 @@
   });
   ```
 
-## 9. Conclusion
-Follow these guidelines to ensure your JavaScript code is consistent, readable, and maintainable. Proper coding conventions help developers collaborate more effectively and make code easier to manage in the long term.
 
 
 Based on [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)
