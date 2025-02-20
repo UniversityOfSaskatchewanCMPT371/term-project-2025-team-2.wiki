@@ -1,4 +1,4 @@
-# JavaScript Style Guide
+# JavaScript Style Guide - Deprecated Use Typescript
 
 ## 1. Naming Conventions
 
