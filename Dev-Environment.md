@@ -1,5 +1,6 @@
-### Docker Container
+### Docker Container 
 1. Docker file and docker compose file located in dev folder
-2. Run docker compose up -d to start container with repo root folder mapped into container, and port 3535 mapped to port 80
-3. Nginx will be started, and hosting the site, may need to use hard reload to see any updates you make
-4. Use docker attach dev-web-1 to run commands inside the dev container, such as prettier or eslint to check code
+2. Run `docker compose up -d` to start container with repo root folder mapped into container, and port 5173 mapped through
+3. Use `Docker attach "container name"`, to open container terminal
+4. Use `npm run dev` to start vite development server
+5. See package.json for all script commands, some are: 'style' - to run linter and prettier on all files
