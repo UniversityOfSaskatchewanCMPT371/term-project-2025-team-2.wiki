@@ -1,5 +1,7 @@
 # CSS Style Guide
 
+$${\color{red}\Large\textbf{Note: TailWindCSS should be used, only use custom CSS when absolutely necessary, Avoid}}$$
+
 ## 1. General Guidelines
 
 ### 1.1 Use Standard CSS Syntax
@@ -302,9 +304,5 @@
 
 ### 9.2 Avoid Redundant Comments
 - Avoid commenting on every single rule. Only use comments for important sections or complex code.
-
-## 10. Conclusion
-
-Following these guidelines ensures that your CSS code is clean, maintainable, and scalable. Consistency and readability are key to building a reliable and high-quality web project.
 
 Based on [Google's CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html)
