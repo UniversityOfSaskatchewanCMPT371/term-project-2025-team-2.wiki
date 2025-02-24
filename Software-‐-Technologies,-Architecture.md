@@ -15,3 +15,158 @@ Production container - builds project and starts nginx as static page server
  
 ## Architecture
 
+```mermaid
+---
+title: Component/State
+---
+classDiagram
+
+    ErrorBoundary --> App
+    ErrorBoundary --> GenErrorPage
+
+    App --> SideBar
+    App --> TopBar
+    
+    App --> FileUploader
+    App --> DicomTable
+    App --> FileNavigation
+    App --> FileHeader
+    App --> Footer
+    App --> QuestionModal
+    App --> Modal
+    App --> tagUpdater
+    App --> LoadingScreen
+    App --> DownloadFuncs
+
+    DicomTable --> TableHeader
+    DicomTable --> TableControls
+    DicomTable --> DicomTableBody
+
+    DicomTableBody --> DicomTableRow
+    DicomTableBody --> EmptyTableRow
+    DicomTableBody --> rowUtils
+    DicomTableBody --> Header
+    DicomTableBody --> useFilteredRows
+
+    FileUploader --> DicomParserUtils
+
+    SideBar --> FileTable
+    SideBar --> FileTableBody
+    SideBar --> SettingsModal
+
+    SettingsModal --> ThemeSelector
+    SettingsModal --> SeriesControls
+    SettingsModal --> HiddenTagsOption
+
+
+
+    class App{
+
+    }
+
+    class DicomParserUtils{
+ 
+    }
+
+    class DownloadFuncs{
+
+    }
+
+    class tagUpdater{
+
+    }
+
+    class DicomTable{
+
+    }
+
+    class DicomTableBody{
+
+    }
+
+    class DicomTableRow{
+
+    }
+
+    class EmptyTableRow{
+
+    }
+
+    class rowUtils{
+
+    }
+
+    class TableControls{
+
+    }
+
+    class TableHeader{
+
+    }
+
+    class ErrorBoundary{
+
+    }
+
+    class GenErrorPage{
+
+    }
+
+    class FileHeader{
+
+    }
+
+    class FileTable{
+
+    }
+
+    class FileTableBody{
+
+    }
+
+    class FileUploader{
+
+    }
+
+    class useFilteredRows{
+
+    }
+
+    class FileNavigation{
+
+    }
+
+    class Footer{
+
+    }
+
+    class Header{
+
+    }
+
+    class HiddenTagsOption{
+
+    }
+
+    class SeriesControls{
+
+    }
+
+    class SettingsModal{
+
+    }
+
+    class ThemeSelector{
+
+    }
+
+    class TopBar{
+
+    }
+
+    class LoadingScreen{
+
+    }
+
+```
+
