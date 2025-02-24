@@ -61,7 +61,18 @@ classDiagram
 
 
     class App{
-
+       +CustomFile[]: files, setFiles
+       +any[]: dicomData, setDicomData
+       +number: currentFileIndex, setCurrentFileIndex
+       +boolean: loading, setLoading
+       +boolean: showErrorModal, setShowErrorModal
+       +boolean: series, setSeries
+       +boolean: seriesSwtichModal, SetSeriesSwitchModal
+       +string: downloadOption, setDownloadOption
+       +string: theme, setTheme
+       +any[]: newTagVlaues: setNewTagValues
+       +boolean: showHiddenTags, setShowHiddenTags
+       +any: deferredPrompt, setDeferredPrompt
     }
 
     class DicomParserUtils{
