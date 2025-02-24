@@ -1,6 +1,6 @@
 # CSS Style Guide
 
-$${\color{red}\Large\textbf{Note: TailWindCSS should be used, only use custom CSS when absolutely necessary, Avoid}}$$
+$${\color{red}\Large\textbf{Note: TailWindCSS/DaisyUi should be used, only use custom CSS when absolutely necessary, Avoid}}$$
 
 ## 1. General Guidelines
 
