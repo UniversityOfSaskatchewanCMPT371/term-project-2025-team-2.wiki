@@ -66,6 +66,7 @@ classDiagram
        +number: currentFileIndex, setCurrentFileIndex
        +boolean: loading, setLoading
        +boolean: showErrorModal, setShowErrorModal
+       +boolean: sidebarVisible, setSidebarVisible
        +boolean: series, setSeries
        +boolean: seriesSwtichModal, SetSeriesSwitchModal
        +string: downloadOption, setDownloadOption
@@ -76,7 +77,7 @@ classDiagram
     }
 
     class DicomParserUtils{
- 
+       +string[]: hiddenTags
     }
 
     class DownloadFuncs{
@@ -88,7 +89,7 @@ classDiagram
     }
 
     class DicomTable{
-
+       +string: searchTerm, setSearchTerm
     }
 
     class DicomTableBody{
@@ -96,7 +97,11 @@ classDiagram
     }
 
     class DicomTableRow{
-
+       +string: newValue, setNewValue
+       +boolean: isEditing, setIsEditing
+       +boolean: isExpanded, setIsExpanded
+       +boolean: edited, setEdited
+       +boolean: deleteTag, setDeleteTag
     }
 
     class EmptyTableRow{
@@ -128,7 +133,7 @@ classDiagram
     }
 
     class FileTable{
-
+       +boolean: isModalOpen, setIsModalOpen
     }
 
     class FileTableBody{
@@ -165,6 +170,10 @@ classDiagram
 
     class SettingsModal{
 
+    }
+
+    class SideBar{
+       +boolean: isModalOpen, setIsModalOpen
     }
 
     class ThemeSelector{
