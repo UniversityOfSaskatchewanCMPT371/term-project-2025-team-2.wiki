@@ -214,7 +214,7 @@
 
 ### **11. General Guidelines**
 
-- **No console logs** in production code. Use a logging utility if needed.
-- **Linting**: Set up **ESLint** with the **TypeScript plugin** for consistent code formatting.
-- **Prettier**: Set up **Prettier** for automatic formatting on save.
-- **Avoid complex logic in TSX**: Keep TSX simple. Move logic to functions outside JSX for readability.
+- **No console logs** in production code. Use logging utility.
+- **Linting**: npm run lint - runs **ESLint** with **TypeScript plugin** for issue checking.
+- **Prettier**: use **Prettier** for automatic formatting.
+- **Style**: Use npm run style to run prettier and linter on code set to write and fix.
