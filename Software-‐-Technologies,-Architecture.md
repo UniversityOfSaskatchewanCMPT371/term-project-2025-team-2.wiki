@@ -13,5 +13,4 @@ Dev container supplied, which maps project directory and port
 
 Production container - builds project and starts nginx as static page server
  
-## State / Components 
 
