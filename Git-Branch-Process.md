@@ -40,10 +40,8 @@
   gitGraph
        commit id: "M1"
        commit id: "M2"
-       branch develop
        branch feature_1
        commit id: "F1"
-       checkout develop
        branch feature_2
        commit id: "F2"
        checkout main
@@ -51,14 +49,11 @@
        commit id: "Hot_1"
        checkout main
        merge hot_fix
-       checkout develop
        merge feature_2
        merge feature_1
        checkout main
-       merge develop
        commit id: "M3"
        commit id: "M4"
-       checkout develop
        commit id: "D"
        
 
